@@ -267,7 +267,7 @@ def build_feed(products):
             f"<g:id>{esc(p['id'])}</g:id>",
             f"<g:title>{esc(p['title'])}</g:title>",
             f"<g:description>{esc(p['description'])}</g:description>",
-            f"<link>{esc(p['link'])}</link>",
+            f"<link>{esc(p['link'] + '?utm_source=outfy&utm_medium=social&utm_campaign=outfy_auto')}</link>",
             f"<g:image_link>{esc(p['image_link'])}</g:image_link>",
         ])
 
